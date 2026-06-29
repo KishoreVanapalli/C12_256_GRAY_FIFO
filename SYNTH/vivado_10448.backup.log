@@ -1,0 +1,256 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Tue Apr  8 13:03:54 2025
+# Process ID: 10448
+# Current directory: W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7928 W:\SrINIVAS_JI_24_25\MAJOR_CODE_n_BATCHE\ASYNC_FIFO\SYNTH\ASYNC_GRAY_CODE_FIFO.xpr
+# Log file: W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/vivado.log
+# Journal file: W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.xpr
+INFO: [Project 1-313] Project file moved from 'W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2017.4/data/ip'.
+open_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:10 . Memory (MB): peak = 822.438 ; gain = 132.375
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse -scan_for_includes {W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo.v W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo_test2.v}
+import_files -fileset sim_1 -norecurse {W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo.v W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo_test2.v}
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_async_gray_code_fifo' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_async_gray_code_fifo_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module async_gray_code_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/dual_port_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dual_port_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gray_counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/sync.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sim_1/imports/TESTBENCH/tb_async_gray_code_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_async_gray_code_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+Vivado Simulator 2017.4
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2017.4/bin/unwrapped/win64.o/xelab.exe -wto 5766413a4beb4eb3b9de9c7515db2072 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_async_gray_code_fifo_behav xil_defaultlib.tb_async_gray_code_fifo xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.dual_port_ram
+Compiling module xil_defaultlib.gray_counter
+Compiling module xil_defaultlib.sync
+Compiling module xil_defaultlib.async_gray_code_fifo
+Compiling module xil_defaultlib.tb_async_gray_code_fifo
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_async_gray_code_fifo_behav
+
+****** Webtalk v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_async_gray_code_fifo_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Tue Apr  8 13:06:36 2025...
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 827.805 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '7' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_async_gray_code_fifo_behav -key {Behavioral:sim_1:Functional:tb_async_gray_code_fifo} -tclbatch {tb_async_gray_code_fifo.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2017.4
+Time resolution is 1 ps
+source tb_async_gray_code_fifo.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+xsim: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 842.004 ; gain = 14.199
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_async_gray_code_fifo_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:16 . Memory (MB): peak = 842.066 ; gain = 14.262
+restart
+INFO: [Simtcl 6-17] Simulation restarted
+run all
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 864.602 ; gain = 0.000
+set_property top tb_async_gray_code_fifo_test2 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_async_gray_code_fifo_test2' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_async_gray_code_fifo_test2_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sim_1/imports/TESTBENCH/tb_async_gray_code_fifo_test2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_async_gray_code_fifo_test2
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+Vivado Simulator 2017.4
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2017.4/bin/unwrapped/win64.o/xelab.exe -wto 5766413a4beb4eb3b9de9c7515db2072 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_async_gray_code_fifo_test2_behav xil_defaultlib.tb_async_gray_code_fifo_test2 xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.dual_port_ram
+Compiling module xil_defaultlib.gray_counter
+Compiling module xil_defaultlib.sync
+Compiling module xil_defaultlib.async_gray_code_fifo
+Compiling module xil_defaultlib.tb_async_gray_code_fifo_test2
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_async_gray_code_fifo_test2_behav
+
+****** Webtalk v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_async_gray_code_fifo_test2_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Tue Apr  8 13:11:50 2025...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 864.602 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_async_gray_code_fifo_test2_behav -key {Behavioral:sim_1:Functional:tb_async_gray_code_fifo_test2} -tclbatch {tb_async_gray_code_fifo_test2.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2017.4
+Time resolution is 1 ps
+source tb_async_gray_code_fifo_test2.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+                   0: wr_en=0 rd_en=0 din=00 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               25000: wr_en=1 rd_en=0 din=01 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               35000: wr_en=1 rd_en=0 din=02 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               45000: wr_en=1 rd_en=0 din=03 dout=02 full=0 empty=1 w_threshold=0 r_threshold=0
+               49000: wr_en=1 rd_en=0 din=03 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               55000: wr_en=1 rd_en=0 din=04 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               65000: wr_en=1 rd_en=0 din=05 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               75000: wr_en=1 rd_en=0 din=06 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               85000: wr_en=1 rd_en=0 din=07 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               95000: wr_en=1 rd_en=0 din=08 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              105000: wr_en=1 rd_en=0 din=09 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              115000: wr_en=1 rd_en=0 din=0a dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              125000: wr_en=1 rd_en=0 din=0b dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              135000: wr_en=1 rd_en=0 din=0c dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              145000: wr_en=1 rd_en=0 din=0d dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              155000: wr_en=1 rd_en=0 din=0e dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              165000: wr_en=1 rd_en=0 din=0f dout=02 full=0 empty=0 w_threshold=1 r_threshold=0
+              175000: wr_en=1 rd_en=0 din=10 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              185000: wr_en=0 rd_en=0 din=10 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              245000: wr_en=0 rd_en=1 din=10 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              265000: wr_en=0 rd_en=1 din=10 dout=03 full=0 empty=0 w_threshold=1 r_threshold=0
+              275000: wr_en=0 rd_en=1 din=10 dout=04 full=0 empty=0 w_threshold=1 r_threshold=0
+              295000: wr_en=0 rd_en=1 din=10 dout=05 full=0 empty=0 w_threshold=1 r_threshold=0
+              305000: wr_en=0 rd_en=1 din=10 dout=06 full=0 empty=0 w_threshold=1 r_threshold=0
+              325000: wr_en=0 rd_en=1 din=10 dout=07 full=0 empty=0 w_threshold=1 r_threshold=0
+              335000: wr_en=0 rd_en=1 din=10 dout=08 full=0 empty=0 w_threshold=1 r_threshold=0
+              345000: wr_en=0 rd_en=1 din=10 dout=09 full=0 empty=0 w_threshold=1 r_threshold=0
+              365000: wr_en=0 rd_en=1 din=10 dout=0a full=0 empty=0 w_threshold=1 r_threshold=0
+              375000: wr_en=0 rd_en=1 din=10 dout=0b full=0 empty=0 w_threshold=1 r_threshold=0
+              395000: wr_en=0 rd_en=1 din=10 dout=0c full=0 empty=0 w_threshold=1 r_threshold=0
+              405000: wr_en=0 rd_en=1 din=10 dout=0d full=0 empty=0 w_threshold=1 r_threshold=0
+              415000: wr_en=0 rd_en=1 din=10 dout=0e full=0 empty=0 w_threshold=1 r_threshold=0
+              435000: wr_en=0 rd_en=1 din=10 dout=0f full=0 empty=0 w_threshold=1 r_threshold=0
+              441000: wr_en=0 rd_en=1 din=10 dout=0f full=0 empty=0 w_threshold=1 r_threshold=1
+              445000: wr_en=0 rd_en=1 din=10 dout=10 full=0 empty=0 w_threshold=1 r_threshold=1
+              455000: wr_en=0 rd_en=0 din=10 dout=10 full=0 empty=0 w_threshold=1 r_threshold=1
+              465000: wr_en=1 rd_en=0 din=11 dout=xx full=0 empty=0 w_threshold=1 r_threshold=1
+              475000: wr_en=1 rd_en=0 din=12 dout=xx full=0 empty=0 w_threshold=0 r_threshold=1
+              485000: wr_en=1 rd_en=0 din=13 dout=12 full=0 empty=0 w_threshold=0 r_threshold=1
+              495000: wr_en=1 rd_en=0 din=14 dout=12 full=0 empty=0 w_threshold=0 r_threshold=1
+              505000: wr_en=1 rd_en=0 din=15 dout=12 full=0 empty=0 w_threshold=0 r_threshold=1
+              515000: wr_en=1 rd_en=0 din=16 dout=12 full=0 empty=0 w_threshold=0 r_threshold=1
+              525000: wr_en=1 rd_en=0 din=17 dout=12 full=0 empty=0 w_threshold=0 r_threshold=1
+              535000: wr_en=0 rd_en=0 din=18 dout=12 full=0 empty=0 w_threshold=0 r_threshold=1
+              539000: wr_en=0 rd_en=1 din=18 dout=12 full=0 empty=0 w_threshold=0 r_threshold=1
+              553000: wr_en=0 rd_en=1 din=18 dout=12 full=0 empty=0 w_threshold=0 r_threshold=0
+              555000: wr_en=0 rd_en=1 din=18 dout=13 full=0 empty=0 w_threshold=0 r_threshold=0
+              575000: wr_en=0 rd_en=1 din=18 dout=14 full=0 empty=0 w_threshold=0 r_threshold=0
+              585000: wr_en=0 rd_en=1 din=18 dout=15 full=0 empty=0 w_threshold=0 r_threshold=0
+              605000: wr_en=0 rd_en=1 din=18 dout=16 full=0 empty=0 w_threshold=0 r_threshold=0
+              615000: wr_en=0 rd_en=1 din=18 dout=17 full=0 empty=0 w_threshold=0 r_threshold=0
+              625000: wr_en=0 rd_en=1 din=18 dout=18 full=0 empty=0 w_threshold=0 r_threshold=0
+              637000: wr_en=0 rd_en=0 din=18 dout=18 full=0 empty=0 w_threshold=0 r_threshold=0
+              645000: wr_en=0 rd_en=0 din=18 dout=08 full=0 empty=0 w_threshold=0 r_threshold=0
+              665000: wr_en=1 rd_en=0 din=19 dout=08 full=0 empty=0 w_threshold=0 r_threshold=0
+              675000: wr_en=1 rd_en=0 din=1a dout=08 full=0 empty=0 w_threshold=0 r_threshold=0
+              685000: wr_en=1 rd_en=0 din=1b dout=1a full=0 empty=0 w_threshold=0 r_threshold=0
+              695000: wr_en=1 rd_en=0 din=1c dout=1a full=0 empty=0 w_threshold=0 r_threshold=0
+              705000: wr_en=1 rd_en=0 din=1d dout=1a full=0 empty=0 w_threshold=0 r_threshold=0
+              715000: wr_en=1 rd_en=0 din=1e dout=1a full=0 empty=0 w_threshold=0 r_threshold=0
+              725000: wr_en=1 rd_en=0 din=1f dout=1a full=0 empty=0 w_threshold=0 r_threshold=0
+              735000: wr_en=0 rd_en=0 din=20 dout=1a full=0 empty=0 w_threshold=0 r_threshold=0
+              749000: wr_en=0 rd_en=1 din=20 dout=1a full=0 empty=0 w_threshold=0 r_threshold=0
+              765000: wr_en=0 rd_en=1 din=20 dout=1b full=0 empty=0 w_threshold=0 r_threshold=0
+              785000: wr_en=0 rd_en=1 din=20 dout=1c full=0 empty=0 w_threshold=0 r_threshold=0
+              795000: wr_en=0 rd_en=1 din=20 dout=1d full=0 empty=0 w_threshold=0 r_threshold=0
+              815000: wr_en=0 rd_en=1 din=20 dout=1e full=0 empty=0 w_threshold=0 r_threshold=0
+              825000: wr_en=0 rd_en=1 din=20 dout=1f full=0 empty=0 w_threshold=0 r_threshold=0
+              835000: wr_en=0 rd_en=1 din=20 dout=20 full=0 empty=0 w_threshold=0 r_threshold=0
+              847000: wr_en=0 rd_en=0 din=20 dout=20 full=0 empty=0 w_threshold=0 r_threshold=0
+              855000: wr_en=0 rd_en=0 din=20 dout=0f full=0 empty=0 w_threshold=0 r_threshold=0
+              875000: wr_en=1 rd_en=0 din=21 dout=0f full=0 empty=0 w_threshold=0 r_threshold=0
+              885000: wr_en=1 rd_en=0 din=22 dout=0f full=0 empty=0 w_threshold=1 r_threshold=0
+              895000: wr_en=1 rd_en=0 din=23 dout=22 full=0 empty=0 w_threshold=1 r_threshold=0
+              905000: wr_en=1 rd_en=0 din=24 dout=22 full=0 empty=0 w_threshold=0 r_threshold=0
+              915000: wr_en=1 rd_en=0 din=25 dout=22 full=0 empty=0 w_threshold=0 r_threshold=0
+              925000: wr_en=1 rd_en=0 din=26 dout=22 full=0 empty=0 w_threshold=0 r_threshold=0
+              935000: wr_en=1 rd_en=0 din=27 dout=22 full=0 empty=0 w_threshold=0 r_threshold=0
+              945000: wr_en=0 rd_en=0 din=28 dout=22 full=0 empty=0 w_threshold=0 r_threshold=0
+              959000: wr_en=0 rd_en=1 din=28 dout=22 full=0 empty=0 w_threshold=0 r_threshold=0
+              973000: wr_en=0 rd_en=1 din=28 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              975000: wr_en=0 rd_en=1 din=28 dout=23 full=0 empty=0 w_threshold=0 r_threshold=1
+              995000: wr_en=0 rd_en=1 din=28 dout=24 full=0 empty=0 w_threshold=0 r_threshold=1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_async_gray_code_fifo_test2_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:12 . Memory (MB): peak = 864.602 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 864.602 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Apr  8 13:13:14 2025...

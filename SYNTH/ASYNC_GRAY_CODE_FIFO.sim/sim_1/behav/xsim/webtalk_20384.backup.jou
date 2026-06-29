@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Fri Jan  2 14:51:07 2026
+# Process ID: 20384
+# Current directory: C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_gray_counter_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_gray_counter_behav/webtalk/xsim_webtalk.tcl -notrace

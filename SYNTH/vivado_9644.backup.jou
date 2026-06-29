@@ -1,0 +1,41 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Tue Apr  8 14:03:25 2025
+# Process ID: 9644
+# Current directory: W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent3528 W:\SrINIVAS_JI_24_25\MAJOR_CODE_n_BATCHE\ASYNC_FIFO\SYNTH\ASYNC_GRAY_CODE_FIFO.xpr
+# Log file: W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/vivado.log
+# Journal file: W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.xpr
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_async_gray_code_fifo [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_async_gray_code_fifo.tcl
+restart
+run all
+add_wave {{/tb_async_gray_code_fifo/uut}} 
+restart
+run all
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_async_gray_code_fifo_test2 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_async_gray_code_fifo_test2.tcl
+restart
+run all
+close_sim

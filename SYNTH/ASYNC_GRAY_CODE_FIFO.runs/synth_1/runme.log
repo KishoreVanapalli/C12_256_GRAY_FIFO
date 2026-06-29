@@ -1,0 +1,356 @@
+
+*** Running vivado
+    with args -log async_gray_code_fifo.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source async_gray_code_fifo.tcl
+
+
+****** Vivado v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source async_gray_code_fifo.tcl -notrace
+Command: synth_design -top async_gray_code_fifo -part xc7vx485tffg1157-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx485t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 14632 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 389.016 ; gain = 99.613
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'async_gray_code_fifo' [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v:21]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 16 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'dual_port_ram' [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/dual_port_ram.v:21]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 16 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'dual_port_ram' (1#1) [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/dual_port_ram.v:21]
+INFO: [Synth 8-638] synthesizing module 'gray_counter' [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v:21]
+	Parameter WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'gray_counter' (2#1) [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v:21]
+INFO: [Synth 8-638] synthesizing module 'sync' [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/sync.v:21]
+	Parameter WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'sync' (3#1) [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/sync.v:21]
+INFO: [Synth 8-256] done synthesizing module 'async_gray_code_fifo' (4#1) [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v:21]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 441.148 ; gain = 151.746
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 441.148 ; gain = 151.746
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7vx485tffg1157-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc]
+WARNING: [Constraints 18-401] set_max_delay: 'rclk' is not a valid endpoint. [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc:15]
+Resolution: A valid end point is a data pin of a sequential cell or a primary output or inout port. Please validate that all the objects returned by your query belong to this list.
+CRITICAL WARNING: [Constraints 18-512] set_max_delay: list of objects specified for '-to' option contains no valid endpoints. Please check to make sure at least one valid endpoint is specified. [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc:15]
+WARNING: [Constraints 18-401] set_max_delay: 'wclk' is not a valid endpoint. [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc:16]
+Resolution: A valid end point is a data pin of a sequential cell or a primary output or inout port. Please validate that all the objects returned by your query belong to this list.
+CRITICAL WARNING: [Constraints 18-512] set_max_delay: list of objects specified for '-to' option contains no valid endpoints. Please check to make sure at least one valid endpoint is specified. [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc:16]
+WARNING: [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc:20]
+WARNING: [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc:22]
+Finished Parsing XDC File [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/constrs_1/new/async_gray_fifo.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/async_gray_code_fifo_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/async_gray_code_fifo_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 948.680 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 948.680 ; gain = 659.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7vx485tffg1157-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 948.680 ; gain = 659.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 948.680 ; gain = 659.277
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6014] Unused sequential element binary_reg was removed.  [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v:36]
+WARNING: [Synth 8-6014] Unused sequential element waddr_reg was removed.  [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v:48]
+WARNING: [Synth 8-6014] Unused sequential element raddr_reg was removed.  [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v:48]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:42 ; elapsed = 00:00:45 . Memory (MB): peak = 948.680 ; gain = 659.277
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 2     
++---XORs : 
+	   2 Input      4 Bit         XORs := 2     
++---Registers : 
+	                8 Bit    Registers := 1     
+	                5 Bit    Registers := 6     
+	                4 Bit    Registers := 2     
++---RAMs : 
+	              128 Bit         RAMs := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module async_gray_code_fifo 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 2     
++---Registers : 
+	                4 Bit    Registers := 2     
+Module dual_port_ram 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
++---RAMs : 
+	              128 Bit         RAMs := 1     
+Module gray_counter 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      5 Bit       Adders := 1     
++---XORs : 
+	   2 Input      4 Bit         XORs := 1     
++---Registers : 
+	                5 Bit    Registers := 1     
+Module sync 
+Detailed RTL Component Info : 
++---Registers : 
+	                5 Bit    Registers := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2800 (col length:140)
+BRAMs: 2060 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6014] Unused sequential element wptr/binary_reg was removed.  [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v:36]
+WARNING: [Synth 8-6014] Unused sequential element rptr/binary_reg was removed.  [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v:36]
+WARNING: [Synth 8-6014] Unused sequential element waddr_reg was removed.  [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v:48]
+WARNING: [Synth 8-6014] Unused sequential element raddr_reg was removed.  [W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v:48]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:43 ; elapsed = 00:00:46 . Memory (MB): peak = 948.680 ; gain = 659.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++---------------------+-------------+-----------+----------------------+--------------+
+|Module Name          | RTL Object  | Inference | Size (Depth x Width) | Primitives   | 
++---------------------+-------------+-----------+----------------------+--------------+
+|async_gray_code_fifo | ram/mem_reg | Implied   | 16 x 8               | RAM32M x 2   | 
++---------------------+-------------+-----------+----------------------+--------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:56 ; elapsed = 00:00:59 . Memory (MB): peak = 948.680 ; gain = 659.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:56 ; elapsed = 00:00:59 . Memory (MB): peak = 958.164 ; gain = 668.762
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping  Report
++---------------------+-------------+-----------+----------------------+--------------+
+|Module Name          | RTL Object  | Inference | Size (Depth x Width) | Primitives   | 
++---------------------+-------------+-----------+----------------------+--------------+
+|async_gray_code_fifo | ram/mem_reg | Implied   | 16 x 8               | RAM32M x 2   | 
++---------------------+-------------+-----------+----------------------+--------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:56 ; elapsed = 00:00:59 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     2|
+|2     |LUT1   |     4|
+|3     |LUT2   |     8|
+|4     |LUT3   |     8|
+|5     |LUT4   |     4|
+|6     |LUT5   |     2|
+|7     |LUT6   |     6|
+|8     |RAM32M |     2|
+|9     |FDCE   |    38|
+|10    |FDRE   |     8|
+|11    |IBUF   |    13|
+|12    |OBUF   |    12|
++------+-------+------+
+
+Report Instance Areas: 
++------+-----------+---------------+------+
+|      |Instance   |Module         |Cells |
++------+-----------+---------------+------+
+|1     |top        |               |   107|
+|2     |  rptr     |gray_counter   |    16|
+|3     |  wptr     |gray_counter_1 |    16|
+|4     |  ram      |dual_port_ram  |    10|
+|5     |  sync_r2w |sync           |    10|
+|6     |  sync_w2r |sync_0         |    10|
++------+-----------+---------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 959.379 ; gain = 669.977
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:00:42 . Memory (MB): peak = 959.379 ; gain = 162.445
+Synthesis Optimization Complete : Time (s): cpu = 00:00:57 ; elapsed = 00:01:01 . Memory (MB): peak = 959.379 ; gain = 669.977
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 15 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 2 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+20 Infos, 11 Warnings, 2 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:01 ; elapsed = 00:01:07 . Memory (MB): peak = 972.473 ; gain = 695.844
+INFO: [Common 17-1381] The checkpoint 'W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.runs/synth_1/async_gray_code_fifo.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file async_gray_code_fifo_utilization_synth.rpt -pb async_gray_code_fifo_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.481 . Memory (MB): peak = 972.473 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Sun Feb  2 01:22:28 2025...

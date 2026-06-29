@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="synth_1" LaunchDir="W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+</Runs>
+

@@ -1,0 +1,735 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Fri Jan  2 14:28:47 2026
+# Process ID: 21068
+# Current directory: C:/C12_256_GRAY_FIFO/SYNTH
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7200 C:\C12_256_GRAY_FIFO\SYNTH\ASYNC_GRAY_CODE_FIFO.xpr
+# Log file: C:/C12_256_GRAY_FIFO/SYNTH/vivado.log
+# Journal file: C:/C12_256_GRAY_FIFO/SYNTH\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project -part xc7k70tfbv676-1 C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.xpr
+INFO: [Project 1-313] Project file moved from 'W:/SrINIVAS_JI_24_25/MAJOR_CODE_n_BATCHE/ASYNC_FIFO/SYNTH' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [Project 1-573] Overriding 'synth_1' run's part, 'xc7vx485tffg1157-1', with new part: 'xc7k70tfbv676-1'.
+INFO: [Project 1-573] Overriding 'impl_1' run's part, 'xc7vx485tffg1157-1', with new part: 'xc7k70tfbv676-1'.
+INFO: [Project 1-563] Overriding project part, 'xc7vx485tffg1157-1', with new part: 'xc7k70tfbv676-1'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Vivado/2017.4/data/ip'.
+update_compile_order -fileset sources_1
+set_property top tb_async_gray_code_fifo [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_async_gray_code_fifo' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_async_gray_code_fifo_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/async_gray_code_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module async_gray_code_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/dual_port_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dual_port_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gray_counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/sync.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sim_1/imports/TESTBENCH/tb_async_gray_code_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_async_gray_code_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+Vivado Simulator 2017.4
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: C:/Vivado/2017.4/bin/unwrapped/win64.o/xelab.exe -wto 5766413a4beb4eb3b9de9c7515db2072 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_async_gray_code_fifo_behav xil_defaultlib.tb_async_gray_code_fifo xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.dual_port_ram(ADDR_WIDTH=5,DEPTH...
+Compiling module xil_defaultlib.gray_counter(WIDTH=5)
+Compiling module xil_defaultlib.sync(WIDTH=6)
+Compiling module xil_defaultlib.async_gray_code_fifo
+Compiling module xil_defaultlib.tb_async_gray_code_fifo
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_async_gray_code_fifo_behav
+
+****** Webtalk v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_async_gray_code_fifo_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Fri Jan  2 14:44:26 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_async_gray_code_fifo_behav -key {Behavioral:sim_1:Functional:tb_async_gray_code_fifo} -tclbatch {tb_async_gray_code_fifo.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2017.4
+Time resolution is 1 ps
+source tb_async_gray_code_fifo.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_async_gray_code_fifo_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 805.332 ; gain = 18.480
+restart
+INFO: [Simtcl 6-17] Simulation restarted
+run all
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+set_property top tb_async_gray_code_fifo_test2 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_async_gray_code_fifo_test2' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_async_gray_code_fifo_test2_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sim_1/imports/TESTBENCH/tb_async_gray_code_fifo_test2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_async_gray_code_fifo_test2
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+Vivado Simulator 2017.4
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: C:/Vivado/2017.4/bin/unwrapped/win64.o/xelab.exe -wto 5766413a4beb4eb3b9de9c7515db2072 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_async_gray_code_fifo_test2_behav xil_defaultlib.tb_async_gray_code_fifo_test2 xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.dual_port_ram(ADDR_WIDTH=5,DEPTH...
+Compiling module xil_defaultlib.gray_counter(WIDTH=5)
+Compiling module xil_defaultlib.sync(WIDTH=6)
+Compiling module xil_defaultlib.async_gray_code_fifo
+Compiling module xil_defaultlib.tb_async_gray_code_fifo_test2
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_async_gray_code_fifo_test2_behav
+
+****** Webtalk v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_async_gray_code_fifo_test2_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Fri Jan  2 14:47:33 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_async_gray_code_fifo_test2_behav -key {Behavioral:sim_1:Functional:tb_async_gray_code_fifo_test2} -tclbatch {tb_async_gray_code_fifo_test2.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2017.4
+Time resolution is 1 ps
+source tb_async_gray_code_fifo_test2.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+                   0: wr_en=0 rd_en=0 din=00 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               25000: wr_en=1 rd_en=0 din=01 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               35000: wr_en=1 rd_en=0 din=02 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               45000: wr_en=1 rd_en=0 din=03 dout=02 full=0 empty=1 w_threshold=0 r_threshold=0
+               49000: wr_en=1 rd_en=0 din=03 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               55000: wr_en=1 rd_en=0 din=04 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               65000: wr_en=1 rd_en=0 din=05 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               75000: wr_en=1 rd_en=0 din=06 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               85000: wr_en=1 rd_en=0 din=07 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               95000: wr_en=1 rd_en=0 din=08 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              105000: wr_en=1 rd_en=0 din=09 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              115000: wr_en=1 rd_en=0 din=0a dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              125000: wr_en=1 rd_en=0 din=0b dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              135000: wr_en=1 rd_en=0 din=0c dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              145000: wr_en=1 rd_en=0 din=0d dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              155000: wr_en=1 rd_en=0 din=0e dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              165000: wr_en=1 rd_en=0 din=0f dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              175000: wr_en=1 rd_en=0 din=10 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              185000: wr_en=1 rd_en=0 din=11 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              195000: wr_en=1 rd_en=0 din=12 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              205000: wr_en=1 rd_en=0 din=13 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              215000: wr_en=1 rd_en=0 din=14 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              225000: wr_en=1 rd_en=0 din=15 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              235000: wr_en=1 rd_en=0 din=16 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              245000: wr_en=1 rd_en=0 din=17 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              255000: wr_en=1 rd_en=0 din=18 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              265000: wr_en=1 rd_en=0 din=19 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              275000: wr_en=1 rd_en=0 din=1a dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              285000: wr_en=1 rd_en=0 din=1b dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              295000: wr_en=1 rd_en=0 din=1c dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              305000: wr_en=1 rd_en=0 din=1d dout=02 full=0 empty=0 w_threshold=1 r_threshold=0
+              315000: wr_en=1 rd_en=0 din=1e dout=02 full=0 empty=0 w_threshold=1 r_threshold=0
+              325000: wr_en=1 rd_en=0 din=1f dout=02 full=0 empty=0 w_threshold=1 r_threshold=0
+              335000: wr_en=1 rd_en=0 din=20 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              345000: wr_en=0 rd_en=0 din=20 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              399000: wr_en=0 rd_en=1 din=20 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              415000: wr_en=0 rd_en=1 din=20 dout=03 full=0 empty=0 w_threshold=1 r_threshold=0
+              435000: wr_en=0 rd_en=1 din=20 dout=04 full=0 empty=0 w_threshold=1 r_threshold=0
+              445000: wr_en=0 rd_en=1 din=20 dout=05 full=0 empty=0 w_threshold=1 r_threshold=0
+              465000: wr_en=0 rd_en=1 din=20 dout=06 full=0 empty=0 w_threshold=1 r_threshold=0
+              475000: wr_en=0 rd_en=1 din=20 dout=07 full=0 empty=0 w_threshold=1 r_threshold=0
+              485000: wr_en=0 rd_en=1 din=20 dout=08 full=0 empty=0 w_threshold=1 r_threshold=0
+              505000: wr_en=0 rd_en=1 din=20 dout=09 full=0 empty=0 w_threshold=1 r_threshold=0
+              515000: wr_en=0 rd_en=1 din=20 dout=0a full=0 empty=0 w_threshold=1 r_threshold=0
+              535000: wr_en=0 rd_en=1 din=20 dout=0b full=0 empty=0 w_threshold=1 r_threshold=0
+              545000: wr_en=0 rd_en=1 din=20 dout=0c full=0 empty=0 w_threshold=1 r_threshold=0
+              555000: wr_en=0 rd_en=1 din=20 dout=0d full=0 empty=0 w_threshold=1 r_threshold=0
+              575000: wr_en=0 rd_en=1 din=20 dout=0e full=0 empty=0 w_threshold=1 r_threshold=0
+              585000: wr_en=0 rd_en=1 din=20 dout=0f full=0 empty=0 w_threshold=1 r_threshold=0
+              605000: wr_en=0 rd_en=1 din=20 dout=10 full=0 empty=0 w_threshold=1 r_threshold=0
+              615000: wr_en=0 rd_en=1 din=20 dout=11 full=0 empty=0 w_threshold=1 r_threshold=0
+              625000: wr_en=0 rd_en=1 din=20 dout=12 full=0 empty=0 w_threshold=1 r_threshold=0
+              645000: wr_en=0 rd_en=1 din=20 dout=13 full=0 empty=0 w_threshold=1 r_threshold=0
+              655000: wr_en=0 rd_en=1 din=20 dout=14 full=0 empty=0 w_threshold=1 r_threshold=0
+              675000: wr_en=0 rd_en=1 din=20 dout=15 full=0 empty=0 w_threshold=1 r_threshold=0
+              685000: wr_en=0 rd_en=1 din=20 dout=16 full=0 empty=0 w_threshold=1 r_threshold=0
+              695000: wr_en=0 rd_en=1 din=20 dout=17 full=0 empty=0 w_threshold=1 r_threshold=0
+              715000: wr_en=0 rd_en=1 din=20 dout=18 full=0 empty=0 w_threshold=1 r_threshold=0
+              725000: wr_en=0 rd_en=1 din=20 dout=19 full=0 empty=0 w_threshold=1 r_threshold=0
+              745000: wr_en=0 rd_en=1 din=20 dout=1a full=0 empty=0 w_threshold=1 r_threshold=0
+              755000: wr_en=0 rd_en=1 din=20 dout=1b full=0 empty=0 w_threshold=1 r_threshold=0
+              765000: wr_en=0 rd_en=1 din=20 dout=1c full=0 empty=0 w_threshold=1 r_threshold=0
+              785000: wr_en=0 rd_en=1 din=20 dout=1d full=0 empty=0 w_threshold=1 r_threshold=0
+              791000: wr_en=0 rd_en=1 din=20 dout=1d full=0 empty=0 w_threshold=1 r_threshold=1
+              795000: wr_en=0 rd_en=1 din=20 dout=1e full=0 empty=0 w_threshold=1 r_threshold=1
+              815000: wr_en=0 rd_en=1 din=20 dout=1f full=0 empty=0 w_threshold=1 r_threshold=1
+              825000: wr_en=0 rd_en=1 din=20 dout=20 full=0 empty=0 w_threshold=1 r_threshold=1
+              833000: wr_en=0 rd_en=0 din=20 dout=20 full=0 empty=0 w_threshold=1 r_threshold=1
+              835000: wr_en=1 rd_en=0 din=21 dout=xx full=0 empty=0 w_threshold=1 r_threshold=1
+              845000: wr_en=1 rd_en=0 din=22 dout=xx full=0 empty=0 w_threshold=0 r_threshold=1
+              855000: wr_en=1 rd_en=0 din=23 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              865000: wr_en=1 rd_en=0 din=24 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              875000: wr_en=1 rd_en=0 din=25 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              885000: wr_en=1 rd_en=0 din=26 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              895000: wr_en=1 rd_en=0 din=27 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              905000: wr_en=1 rd_en=0 din=28 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              915000: wr_en=1 rd_en=0 din=29 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              925000: wr_en=1 rd_en=0 din=2a dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              935000: wr_en=1 rd_en=0 din=2b dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              945000: wr_en=1 rd_en=0 din=2c dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              955000: wr_en=1 rd_en=0 din=2d dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              965000: wr_en=1 rd_en=0 din=2e dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              975000: wr_en=1 rd_en=0 din=2f dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              985000: wr_en=0 rd_en=0 din=30 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              987000: wr_en=0 rd_en=1 din=30 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_async_gray_code_fifo_test2_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 810.574 ; gain = 2.688
+restart
+INFO: [Simtcl 6-17] Simulation restarted
+run all
+                   0: wr_en=0 rd_en=0 din=00 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               25000: wr_en=1 rd_en=0 din=01 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               35000: wr_en=1 rd_en=0 din=02 dout=xx full=0 empty=1 w_threshold=0 r_threshold=0
+               45000: wr_en=1 rd_en=0 din=03 dout=02 full=0 empty=1 w_threshold=0 r_threshold=0
+               49000: wr_en=1 rd_en=0 din=03 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               55000: wr_en=1 rd_en=0 din=04 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               65000: wr_en=1 rd_en=0 din=05 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               75000: wr_en=1 rd_en=0 din=06 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               85000: wr_en=1 rd_en=0 din=07 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+               95000: wr_en=1 rd_en=0 din=08 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              105000: wr_en=1 rd_en=0 din=09 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              115000: wr_en=1 rd_en=0 din=0a dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              125000: wr_en=1 rd_en=0 din=0b dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              135000: wr_en=1 rd_en=0 din=0c dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              145000: wr_en=1 rd_en=0 din=0d dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              155000: wr_en=1 rd_en=0 din=0e dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              165000: wr_en=1 rd_en=0 din=0f dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              175000: wr_en=1 rd_en=0 din=10 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              185000: wr_en=1 rd_en=0 din=11 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              195000: wr_en=1 rd_en=0 din=12 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              205000: wr_en=1 rd_en=0 din=13 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              215000: wr_en=1 rd_en=0 din=14 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              225000: wr_en=1 rd_en=0 din=15 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              235000: wr_en=1 rd_en=0 din=16 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              245000: wr_en=1 rd_en=0 din=17 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              255000: wr_en=1 rd_en=0 din=18 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              265000: wr_en=1 rd_en=0 din=19 dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              275000: wr_en=1 rd_en=0 din=1a dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              285000: wr_en=1 rd_en=0 din=1b dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              295000: wr_en=1 rd_en=0 din=1c dout=02 full=0 empty=0 w_threshold=0 r_threshold=0
+              305000: wr_en=1 rd_en=0 din=1d dout=02 full=0 empty=0 w_threshold=1 r_threshold=0
+              315000: wr_en=1 rd_en=0 din=1e dout=02 full=0 empty=0 w_threshold=1 r_threshold=0
+              325000: wr_en=1 rd_en=0 din=1f dout=02 full=0 empty=0 w_threshold=1 r_threshold=0
+              335000: wr_en=1 rd_en=0 din=20 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              345000: wr_en=0 rd_en=0 din=20 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              399000: wr_en=0 rd_en=1 din=20 dout=02 full=1 empty=0 w_threshold=1 r_threshold=0
+              415000: wr_en=0 rd_en=1 din=20 dout=03 full=0 empty=0 w_threshold=1 r_threshold=0
+              435000: wr_en=0 rd_en=1 din=20 dout=04 full=0 empty=0 w_threshold=1 r_threshold=0
+              445000: wr_en=0 rd_en=1 din=20 dout=05 full=0 empty=0 w_threshold=1 r_threshold=0
+              465000: wr_en=0 rd_en=1 din=20 dout=06 full=0 empty=0 w_threshold=1 r_threshold=0
+              475000: wr_en=0 rd_en=1 din=20 dout=07 full=0 empty=0 w_threshold=1 r_threshold=0
+              485000: wr_en=0 rd_en=1 din=20 dout=08 full=0 empty=0 w_threshold=1 r_threshold=0
+              505000: wr_en=0 rd_en=1 din=20 dout=09 full=0 empty=0 w_threshold=1 r_threshold=0
+              515000: wr_en=0 rd_en=1 din=20 dout=0a full=0 empty=0 w_threshold=1 r_threshold=0
+              535000: wr_en=0 rd_en=1 din=20 dout=0b full=0 empty=0 w_threshold=1 r_threshold=0
+              545000: wr_en=0 rd_en=1 din=20 dout=0c full=0 empty=0 w_threshold=1 r_threshold=0
+              555000: wr_en=0 rd_en=1 din=20 dout=0d full=0 empty=0 w_threshold=1 r_threshold=0
+              575000: wr_en=0 rd_en=1 din=20 dout=0e full=0 empty=0 w_threshold=1 r_threshold=0
+              585000: wr_en=0 rd_en=1 din=20 dout=0f full=0 empty=0 w_threshold=1 r_threshold=0
+              605000: wr_en=0 rd_en=1 din=20 dout=10 full=0 empty=0 w_threshold=1 r_threshold=0
+              615000: wr_en=0 rd_en=1 din=20 dout=11 full=0 empty=0 w_threshold=1 r_threshold=0
+              625000: wr_en=0 rd_en=1 din=20 dout=12 full=0 empty=0 w_threshold=1 r_threshold=0
+              645000: wr_en=0 rd_en=1 din=20 dout=13 full=0 empty=0 w_threshold=1 r_threshold=0
+              655000: wr_en=0 rd_en=1 din=20 dout=14 full=0 empty=0 w_threshold=1 r_threshold=0
+              675000: wr_en=0 rd_en=1 din=20 dout=15 full=0 empty=0 w_threshold=1 r_threshold=0
+              685000: wr_en=0 rd_en=1 din=20 dout=16 full=0 empty=0 w_threshold=1 r_threshold=0
+              695000: wr_en=0 rd_en=1 din=20 dout=17 full=0 empty=0 w_threshold=1 r_threshold=0
+              715000: wr_en=0 rd_en=1 din=20 dout=18 full=0 empty=0 w_threshold=1 r_threshold=0
+              725000: wr_en=0 rd_en=1 din=20 dout=19 full=0 empty=0 w_threshold=1 r_threshold=0
+              745000: wr_en=0 rd_en=1 din=20 dout=1a full=0 empty=0 w_threshold=1 r_threshold=0
+              755000: wr_en=0 rd_en=1 din=20 dout=1b full=0 empty=0 w_threshold=1 r_threshold=0
+              765000: wr_en=0 rd_en=1 din=20 dout=1c full=0 empty=0 w_threshold=1 r_threshold=0
+              785000: wr_en=0 rd_en=1 din=20 dout=1d full=0 empty=0 w_threshold=1 r_threshold=0
+              791000: wr_en=0 rd_en=1 din=20 dout=1d full=0 empty=0 w_threshold=1 r_threshold=1
+              795000: wr_en=0 rd_en=1 din=20 dout=1e full=0 empty=0 w_threshold=1 r_threshold=1
+              815000: wr_en=0 rd_en=1 din=20 dout=1f full=0 empty=0 w_threshold=1 r_threshold=1
+              825000: wr_en=0 rd_en=1 din=20 dout=20 full=0 empty=0 w_threshold=1 r_threshold=1
+              833000: wr_en=0 rd_en=0 din=20 dout=20 full=0 empty=0 w_threshold=1 r_threshold=1
+              835000: wr_en=1 rd_en=0 din=21 dout=xx full=0 empty=0 w_threshold=1 r_threshold=1
+              845000: wr_en=1 rd_en=0 din=22 dout=xx full=0 empty=0 w_threshold=0 r_threshold=1
+              855000: wr_en=1 rd_en=0 din=23 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              865000: wr_en=1 rd_en=0 din=24 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              875000: wr_en=1 rd_en=0 din=25 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              885000: wr_en=1 rd_en=0 din=26 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              895000: wr_en=1 rd_en=0 din=27 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              905000: wr_en=1 rd_en=0 din=28 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              915000: wr_en=1 rd_en=0 din=29 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              925000: wr_en=1 rd_en=0 din=2a dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              935000: wr_en=1 rd_en=0 din=2b dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              945000: wr_en=1 rd_en=0 din=2c dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              955000: wr_en=1 rd_en=0 din=2d dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              965000: wr_en=1 rd_en=0 din=2e dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              975000: wr_en=1 rd_en=0 din=2f dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              985000: wr_en=0 rd_en=0 din=30 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+              987000: wr_en=0 rd_en=1 din=30 dout=22 full=0 empty=0 w_threshold=0 r_threshold=1
+             1001000: wr_en=0 rd_en=1 din=30 dout=22 full=0 empty=0 w_threshold=0 r_threshold=0
+             1005000: wr_en=0 rd_en=1 din=30 dout=23 full=0 empty=0 w_threshold=0 r_threshold=0
+             1025000: wr_en=0 rd_en=1 din=30 dout=24 full=0 empty=0 w_threshold=0 r_threshold=0
+             1035000: wr_en=0 rd_en=1 din=30 dout=25 full=0 empty=0 w_threshold=0 r_threshold=0
+             1045000: wr_en=0 rd_en=1 din=30 dout=26 full=0 empty=0 w_threshold=0 r_threshold=0
+             1065000: wr_en=0 rd_en=1 din=30 dout=27 full=0 empty=0 w_threshold=0 r_threshold=0
+             1075000: wr_en=0 rd_en=1 din=30 dout=28 full=0 empty=0 w_threshold=0 r_threshold=0
+             1095000: wr_en=0 rd_en=1 din=30 dout=29 full=0 empty=0 w_threshold=0 r_threshold=0
+             1105000: wr_en=0 rd_en=1 din=30 dout=2a full=0 empty=0 w_threshold=0 r_threshold=0
+             1115000: wr_en=0 rd_en=1 din=30 dout=2b full=0 empty=0 w_threshold=0 r_threshold=0
+             1135000: wr_en=0 rd_en=1 din=30 dout=2c full=0 empty=0 w_threshold=0 r_threshold=0
+             1145000: wr_en=0 rd_en=1 din=30 dout=2d full=0 empty=0 w_threshold=0 r_threshold=0
+             1165000: wr_en=0 rd_en=1 din=30 dout=2e full=0 empty=0 w_threshold=0 r_threshold=0
+             1175000: wr_en=0 rd_en=1 din=30 dout=2f full=0 empty=0 w_threshold=0 r_threshold=0
+             1185000: wr_en=0 rd_en=1 din=30 dout=30 full=0 empty=0 w_threshold=0 r_threshold=0
+             1197000: wr_en=0 rd_en=0 din=30 dout=30 full=0 empty=0 w_threshold=0 r_threshold=0
+             1205000: wr_en=0 rd_en=0 din=30 dout=10 full=0 empty=0 w_threshold=0 r_threshold=0
+             1225000: wr_en=1 rd_en=0 din=31 dout=10 full=0 empty=0 w_threshold=0 r_threshold=0
+             1235000: wr_en=1 rd_en=0 din=32 dout=10 full=0 empty=0 w_threshold=0 r_threshold=0
+             1245000: wr_en=1 rd_en=0 din=33 dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1255000: wr_en=1 rd_en=0 din=34 dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1265000: wr_en=1 rd_en=0 din=35 dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1275000: wr_en=1 rd_en=0 din=36 dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1285000: wr_en=1 rd_en=0 din=37 dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1295000: wr_en=1 rd_en=0 din=38 dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1305000: wr_en=1 rd_en=0 din=39 dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1315000: wr_en=1 rd_en=0 din=3a dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1325000: wr_en=1 rd_en=0 din=3b dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1335000: wr_en=1 rd_en=0 din=3c dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1345000: wr_en=1 rd_en=0 din=3d dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1355000: wr_en=1 rd_en=0 din=3e dout=32 full=0 empty=0 w_threshold=0 r_threshold=0
+             1365000: wr_en=1 rd_en=0 din=3f dout=32 full=0 empty=0 w_threshold=1 r_threshold=0
+             1375000: wr_en=0 rd_en=0 din=40 dout=32 full=0 empty=0 w_threshold=1 r_threshold=0
+             1379000: wr_en=0 rd_en=1 din=40 dout=32 full=0 empty=0 w_threshold=1 r_threshold=0
+             1395000: wr_en=0 rd_en=1 din=40 dout=33 full=0 empty=0 w_threshold=1 r_threshold=0
+             1415000: wr_en=0 rd_en=1 din=40 dout=34 full=0 empty=0 w_threshold=1 r_threshold=0
+             1425000: wr_en=0 rd_en=1 din=40 dout=35 full=0 empty=0 w_threshold=1 r_threshold=0
+             1445000: wr_en=0 rd_en=1 din=40 dout=36 full=0 empty=0 w_threshold=1 r_threshold=0
+             1455000: wr_en=0 rd_en=1 din=40 dout=37 full=0 empty=0 w_threshold=1 r_threshold=0
+             1465000: wr_en=0 rd_en=1 din=40 dout=38 full=0 empty=0 w_threshold=1 r_threshold=0
+             1485000: wr_en=0 rd_en=1 din=40 dout=39 full=0 empty=0 w_threshold=1 r_threshold=0
+             1495000: wr_en=0 rd_en=1 din=40 dout=3a full=0 empty=0 w_threshold=1 r_threshold=0
+             1515000: wr_en=0 rd_en=1 din=40 dout=3b full=0 empty=0 w_threshold=1 r_threshold=0
+             1525000: wr_en=0 rd_en=1 din=40 dout=3c full=0 empty=0 w_threshold=1 r_threshold=0
+             1535000: wr_en=0 rd_en=1 din=40 dout=3d full=0 empty=0 w_threshold=1 r_threshold=0
+             1555000: wr_en=0 rd_en=1 din=40 dout=3e full=0 empty=0 w_threshold=1 r_threshold=0
+             1565000: wr_en=0 rd_en=1 din=40 dout=3f full=0 empty=0 w_threshold=1 r_threshold=0
+             1575000: wr_en=0 rd_en=1 din=40 dout=3f full=0 empty=0 w_threshold=1 r_threshold=1
+             1585000: wr_en=0 rd_en=1 din=40 dout=40 full=0 empty=0 w_threshold=1 r_threshold=1
+             1589000: wr_en=0 rd_en=0 din=40 dout=40 full=0 empty=0 w_threshold=1 r_threshold=1
+             1595000: wr_en=0 rd_en=0 din=40 dout=1f full=0 empty=0 w_threshold=1 r_threshold=1
+             1615000: wr_en=1 rd_en=0 din=41 dout=1f full=0 empty=0 w_threshold=1 r_threshold=1
+             1625000: wr_en=1 rd_en=0 din=42 dout=1f full=0 empty=0 w_threshold=1 r_threshold=1
+             1635000: wr_en=1 rd_en=0 din=43 dout=42 full=0 empty=0 w_threshold=1 r_threshold=1
+             1645000: wr_en=1 rd_en=0 din=44 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1655000: wr_en=1 rd_en=0 din=45 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1665000: wr_en=1 rd_en=0 din=46 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1675000: wr_en=1 rd_en=0 din=47 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1685000: wr_en=1 rd_en=0 din=48 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1695000: wr_en=1 rd_en=0 din=49 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1705000: wr_en=1 rd_en=0 din=4a dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1715000: wr_en=1 rd_en=0 din=4b dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1725000: wr_en=1 rd_en=0 din=4c dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1735000: wr_en=1 rd_en=0 din=4d dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1745000: wr_en=1 rd_en=0 din=4e dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1755000: wr_en=1 rd_en=0 din=4f dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1765000: wr_en=0 rd_en=0 din=50 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1771000: wr_en=0 rd_en=1 din=50 dout=42 full=0 empty=0 w_threshold=0 r_threshold=1
+             1795000: wr_en=0 rd_en=1 din=50 dout=43 full=0 empty=0 w_threshold=0 r_threshold=1
+             1805000: wr_en=0 rd_en=1 din=50 dout=44 full=0 empty=0 w_threshold=0 r_threshold=1
+             1813000: wr_en=0 rd_en=1 din=50 dout=44 full=0 empty=0 w_threshold=0 r_threshold=0
+             1815000: wr_en=0 rd_en=1 din=50 dout=45 full=0 empty=0 w_threshold=0 r_threshold=0
+             1835000: wr_en=0 rd_en=1 din=50 dout=46 full=0 empty=0 w_threshold=0 r_threshold=0
+             1845000: wr_en=0 rd_en=1 din=50 dout=47 full=0 empty=0 w_threshold=0 r_threshold=0
+             1865000: wr_en=0 rd_en=1 din=50 dout=48 full=0 empty=0 w_threshold=0 r_threshold=0
+             1875000: wr_en=0 rd_en=1 din=50 dout=49 full=0 empty=0 w_threshold=0 r_threshold=0
+             1885000: wr_en=0 rd_en=1 din=50 dout=4a full=0 empty=0 w_threshold=0 r_threshold=0
+             1905000: wr_en=0 rd_en=1 din=50 dout=4b full=0 empty=0 w_threshold=0 r_threshold=0
+             1915000: wr_en=0 rd_en=1 din=50 dout=4c full=0 empty=0 w_threshold=0 r_threshold=0
+             1935000: wr_en=0 rd_en=1 din=50 dout=4d full=0 empty=0 w_threshold=0 r_threshold=0
+             1945000: wr_en=0 rd_en=1 din=50 dout=4e full=0 empty=0 w_threshold=0 r_threshold=0
+             1955000: wr_en=0 rd_en=1 din=50 dout=4f full=0 empty=0 w_threshold=0 r_threshold=0
+             1975000: wr_en=0 rd_en=1 din=50 dout=50 full=0 empty=0 w_threshold=0 r_threshold=0
+             1981000: wr_en=0 rd_en=0 din=50 dout=50 full=0 empty=0 w_threshold=0 r_threshold=0
+             1985000: wr_en=0 rd_en=0 din=50 dout=2f full=0 empty=0 w_threshold=0 r_threshold=0
+             2005000: wr_en=1 rd_en=0 din=51 dout=2f full=0 empty=0 w_threshold=0 r_threshold=0
+             2015000: wr_en=1 rd_en=0 din=52 dout=2f full=0 empty=0 w_threshold=0 r_threshold=0
+             2025000: wr_en=1 rd_en=0 din=53 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2035000: wr_en=1 rd_en=0 din=54 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2045000: wr_en=1 rd_en=0 din=55 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2055000: wr_en=1 rd_en=0 din=56 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2065000: wr_en=1 rd_en=0 din=57 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2075000: wr_en=1 rd_en=0 din=58 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2085000: wr_en=1 rd_en=0 din=59 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2095000: wr_en=1 rd_en=0 din=5a dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2105000: wr_en=1 rd_en=0 din=5b dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2115000: wr_en=1 rd_en=0 din=5c dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2125000: wr_en=1 rd_en=0 din=5d dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2135000: wr_en=1 rd_en=0 din=5e dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2145000: wr_en=1 rd_en=0 din=5f dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2155000: wr_en=0 rd_en=0 din=60 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2163000: wr_en=0 rd_en=1 din=60 dout=52 full=0 empty=0 w_threshold=0 r_threshold=0
+             2185000: wr_en=0 rd_en=1 din=60 dout=53 full=0 empty=0 w_threshold=0 r_threshold=0
+             2195000: wr_en=0 rd_en=1 din=60 dout=54 full=0 empty=0 w_threshold=0 r_threshold=0
+             2215000: wr_en=0 rd_en=1 din=60 dout=55 full=0 empty=0 w_threshold=0 r_threshold=0
+             2225000: wr_en=0 rd_en=1 din=60 dout=56 full=0 empty=0 w_threshold=0 r_threshold=0
+             2235000: wr_en=0 rd_en=1 din=60 dout=57 full=0 empty=0 w_threshold=0 r_threshold=0
+             2255000: wr_en=0 rd_en=1 din=60 dout=58 full=0 empty=0 w_threshold=0 r_threshold=0
+             2265000: wr_en=0 rd_en=1 din=60 dout=59 full=0 empty=0 w_threshold=0 r_threshold=0
+             2285000: wr_en=0 rd_en=1 din=60 dout=5a full=0 empty=0 w_threshold=0 r_threshold=0
+             2295000: wr_en=0 rd_en=1 din=60 dout=5b full=0 empty=0 w_threshold=0 r_threshold=0
+             2305000: wr_en=0 rd_en=1 din=60 dout=5c full=0 empty=0 w_threshold=0 r_threshold=0
+             2325000: wr_en=0 rd_en=1 din=60 dout=5d full=0 empty=0 w_threshold=0 r_threshold=0
+             2335000: wr_en=0 rd_en=1 din=60 dout=5e full=0 empty=0 w_threshold=0 r_threshold=0
+             2355000: wr_en=0 rd_en=1 din=60 dout=5f full=0 empty=0 w_threshold=0 r_threshold=0
+             2365000: wr_en=0 rd_en=1 din=60 dout=60 full=0 empty=0 w_threshold=0 r_threshold=0
+             2373000: wr_en=0 rd_en=0 din=60 dout=60 full=0 empty=0 w_threshold=0 r_threshold=0
+             2375000: wr_en=0 rd_en=0 din=60 dout=3f full=0 empty=0 w_threshold=0 r_threshold=0
+             2395000: wr_en=1 rd_en=0 din=61 dout=3f full=0 empty=0 w_threshold=0 r_threshold=0
+             2405000: wr_en=1 rd_en=0 din=62 dout=3f full=0 empty=0 w_threshold=1 r_threshold=0
+             2415000: wr_en=1 rd_en=0 din=63 dout=62 full=0 empty=0 w_threshold=1 r_threshold=0
+             2425000: wr_en=1 rd_en=0 din=64 dout=62 full=0 empty=0 w_threshold=1 r_threshold=0
+             2435000: wr_en=1 rd_en=0 din=65 dout=62 full=0 empty=0 w_threshold=1 r_threshold=0
+             2445000: wr_en=1 rd_en=0 din=66 dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2455000: wr_en=1 rd_en=0 din=67 dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2465000: wr_en=1 rd_en=0 din=68 dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2475000: wr_en=1 rd_en=0 din=69 dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2485000: wr_en=1 rd_en=0 din=6a dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2495000: wr_en=1 rd_en=0 din=6b dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2505000: wr_en=1 rd_en=0 din=6c dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2515000: wr_en=1 rd_en=0 din=6d dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2525000: wr_en=1 rd_en=0 din=6e dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2535000: wr_en=1 rd_en=0 din=6f dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2545000: wr_en=0 rd_en=0 din=70 dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2555000: wr_en=0 rd_en=1 din=70 dout=62 full=0 empty=0 w_threshold=0 r_threshold=0
+             2569000: wr_en=0 rd_en=1 din=70 dout=62 full=0 empty=0 w_threshold=0 r_threshold=1
+             2575000: wr_en=0 rd_en=1 din=70 dout=63 full=0 empty=0 w_threshold=0 r_threshold=1
+             2585000: wr_en=0 rd_en=1 din=70 dout=64 full=0 empty=0 w_threshold=0 r_threshold=1
+             2605000: wr_en=0 rd_en=1 din=70 dout=65 full=0 empty=0 w_threshold=0 r_threshold=1
+             2615000: wr_en=0 rd_en=1 din=70 dout=66 full=0 empty=0 w_threshold=0 r_threshold=1
+             2625000: wr_en=0 rd_en=1 din=70 dout=66 full=0 empty=0 w_threshold=0 r_threshold=0
+             2635000: wr_en=0 rd_en=1 din=70 dout=67 full=0 empty=0 w_threshold=0 r_threshold=0
+             2645000: wr_en=0 rd_en=1 din=70 dout=68 full=0 empty=0 w_threshold=0 r_threshold=0
+             2655000: wr_en=0 rd_en=1 din=70 dout=69 full=0 empty=0 w_threshold=0 r_threshold=0
+             2675000: wr_en=0 rd_en=1 din=70 dout=6a full=0 empty=0 w_threshold=0 r_threshold=0
+             2685000: wr_en=0 rd_en=1 din=70 dout=6b full=0 empty=0 w_threshold=0 r_threshold=0
+             2705000: wr_en=0 rd_en=1 din=70 dout=6c full=0 empty=0 w_threshold=0 r_threshold=0
+             2715000: wr_en=0 rd_en=1 din=70 dout=6d full=0 empty=0 w_threshold=0 r_threshold=0
+             2725000: wr_en=0 rd_en=1 din=70 dout=6e full=0 empty=0 w_threshold=0 r_threshold=0
+             2745000: wr_en=0 rd_en=1 din=70 dout=6f full=0 empty=0 w_threshold=0 r_threshold=0
+             2755000: wr_en=0 rd_en=1 din=70 dout=70 full=0 empty=0 w_threshold=0 r_threshold=0
+             2765000: wr_en=0 rd_en=0 din=70 dout=70 full=0 empty=0 w_threshold=0 r_threshold=0
+             2775000: wr_en=0 rd_en=0 din=70 dout=4f full=0 empty=0 w_threshold=0 r_threshold=0
+             2785000: wr_en=1 rd_en=0 din=71 dout=4f full=0 empty=0 w_threshold=0 r_threshold=0
+             2795000: wr_en=1 rd_en=0 din=72 dout=4f full=0 empty=0 w_threshold=0 r_threshold=0
+             2805000: wr_en=1 rd_en=0 din=73 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2815000: wr_en=1 rd_en=0 din=74 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2825000: wr_en=1 rd_en=0 din=75 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2835000: wr_en=1 rd_en=0 din=76 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2845000: wr_en=1 rd_en=0 din=77 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2855000: wr_en=1 rd_en=0 din=78 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2865000: wr_en=1 rd_en=0 din=79 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2875000: wr_en=1 rd_en=0 din=7a dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2885000: wr_en=1 rd_en=0 din=7b dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2895000: wr_en=1 rd_en=0 din=7c dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2905000: wr_en=1 rd_en=0 din=7d dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2915000: wr_en=1 rd_en=0 din=7e dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2925000: wr_en=1 rd_en=0 din=7f dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2935000: wr_en=0 rd_en=0 din=80 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2947000: wr_en=0 rd_en=1 din=80 dout=72 full=0 empty=0 w_threshold=0 r_threshold=0
+             2965000: wr_en=0 rd_en=1 din=80 dout=73 full=0 empty=0 w_threshold=0 r_threshold=0
+             2985000: wr_en=0 rd_en=1 din=80 dout=74 full=0 empty=0 w_threshold=0 r_threshold=0
+             2995000: wr_en=0 rd_en=1 din=80 dout=75 full=0 empty=0 w_threshold=0 r_threshold=0
+             3005000: wr_en=0 rd_en=1 din=80 dout=76 full=0 empty=0 w_threshold=0 r_threshold=0
+             3025000: wr_en=0 rd_en=1 din=80 dout=77 full=0 empty=0 w_threshold=0 r_threshold=0
+             3035000: wr_en=0 rd_en=1 din=80 dout=78 full=0 empty=0 w_threshold=0 r_threshold=0
+             3055000: wr_en=0 rd_en=1 din=80 dout=79 full=0 empty=0 w_threshold=0 r_threshold=0
+             3065000: wr_en=0 rd_en=1 din=80 dout=7a full=0 empty=0 w_threshold=0 r_threshold=0
+             3075000: wr_en=0 rd_en=1 din=80 dout=7b full=0 empty=0 w_threshold=0 r_threshold=0
+             3095000: wr_en=0 rd_en=1 din=80 dout=7c full=0 empty=0 w_threshold=0 r_threshold=0
+             3105000: wr_en=0 rd_en=1 din=80 dout=7d full=0 empty=0 w_threshold=0 r_threshold=0
+             3125000: wr_en=0 rd_en=1 din=80 dout=7e full=0 empty=0 w_threshold=0 r_threshold=0
+             3135000: wr_en=0 rd_en=1 din=80 dout=7f full=0 empty=0 w_threshold=0 r_threshold=0
+             3145000: wr_en=0 rd_en=1 din=80 dout=80 full=0 empty=0 w_threshold=0 r_threshold=0
+             3157000: wr_en=0 rd_en=0 din=80 dout=80 full=0 empty=0 w_threshold=0 r_threshold=0
+             3165000: wr_en=0 rd_en=0 din=80 dout=5f full=0 empty=0 w_threshold=0 r_threshold=0
+             3185000: wr_en=1 rd_en=0 din=81 dout=5f full=0 empty=0 w_threshold=0 r_threshold=0
+             3195000: wr_en=1 rd_en=0 din=82 dout=5f full=0 empty=0 w_threshold=0 r_threshold=0
+             3205000: wr_en=1 rd_en=0 din=83 dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3215000: wr_en=1 rd_en=0 din=84 dout=82 full=0 empty=0 w_threshold=1 r_threshold=0
+             3225000: wr_en=1 rd_en=0 din=85 dout=82 full=0 empty=0 w_threshold=1 r_threshold=0
+             3235000: wr_en=1 rd_en=0 din=86 dout=82 full=0 empty=0 w_threshold=1 r_threshold=0
+             3245000: wr_en=1 rd_en=0 din=87 dout=82 full=0 empty=0 w_threshold=1 r_threshold=0
+             3255000: wr_en=1 rd_en=0 din=88 dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3265000: wr_en=1 rd_en=0 din=89 dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3275000: wr_en=1 rd_en=0 din=8a dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3285000: wr_en=1 rd_en=0 din=8b dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3295000: wr_en=1 rd_en=0 din=8c dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3305000: wr_en=1 rd_en=0 din=8d dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3315000: wr_en=1 rd_en=0 din=8e dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3325000: wr_en=1 rd_en=0 din=8f dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3335000: wr_en=0 rd_en=0 din=90 dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3339000: wr_en=0 rd_en=1 din=90 dout=82 full=0 empty=0 w_threshold=0 r_threshold=0
+             3355000: wr_en=0 rd_en=1 din=90 dout=83 full=0 empty=0 w_threshold=0 r_threshold=0
+             3375000: wr_en=0 rd_en=1 din=90 dout=84 full=0 empty=0 w_threshold=0 r_threshold=0
+             3381000: wr_en=0 rd_en=1 din=90 dout=84 full=0 empty=0 w_threshold=0 r_threshold=1
+             3385000: wr_en=0 rd_en=1 din=90 dout=85 full=0 empty=0 w_threshold=0 r_threshold=1
+             3405000: wr_en=0 rd_en=1 din=90 dout=86 full=0 empty=0 w_threshold=0 r_threshold=1
+             3415000: wr_en=0 rd_en=1 din=90 dout=87 full=0 empty=0 w_threshold=0 r_threshold=1
+             3425000: wr_en=0 rd_en=1 din=90 dout=88 full=0 empty=0 w_threshold=0 r_threshold=1
+             3437000: wr_en=0 rd_en=1 din=90 dout=88 full=0 empty=0 w_threshold=0 r_threshold=0
+             3445000: wr_en=0 rd_en=1 din=90 dout=89 full=0 empty=0 w_threshold=0 r_threshold=0
+             3455000: wr_en=0 rd_en=1 din=90 dout=8a full=0 empty=0 w_threshold=0 r_threshold=0
+             3475000: wr_en=0 rd_en=1 din=90 dout=8b full=0 empty=0 w_threshold=0 r_threshold=0
+             3485000: wr_en=0 rd_en=1 din=90 dout=8c full=0 empty=0 w_threshold=0 r_threshold=0
+             3495000: wr_en=0 rd_en=1 din=90 dout=8d full=0 empty=0 w_threshold=0 r_threshold=0
+             3515000: wr_en=0 rd_en=1 din=90 dout=8e full=0 empty=0 w_threshold=0 r_threshold=0
+             3525000: wr_en=0 rd_en=1 din=90 dout=8f full=0 empty=0 w_threshold=0 r_threshold=0
+             3545000: wr_en=0 rd_en=1 din=90 dout=90 full=0 empty=0 w_threshold=0 r_threshold=0
+             3549000: wr_en=0 rd_en=0 din=90 dout=90 full=0 empty=0 w_threshold=0 r_threshold=0
+             3555000: wr_en=0 rd_en=0 din=90 dout=6f full=0 empty=0 w_threshold=0 r_threshold=0
+             3575000: wr_en=1 rd_en=0 din=91 dout=6f full=0 empty=0 w_threshold=0 r_threshold=0
+             3585000: wr_en=1 rd_en=0 din=92 dout=6f full=0 empty=0 w_threshold=0 r_threshold=0
+             3595000: wr_en=1 rd_en=0 din=93 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3605000: wr_en=1 rd_en=0 din=94 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3615000: wr_en=1 rd_en=0 din=95 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3625000: wr_en=1 rd_en=0 din=96 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3635000: wr_en=1 rd_en=0 din=97 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3645000: wr_en=1 rd_en=0 din=98 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3655000: wr_en=1 rd_en=0 din=99 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3665000: wr_en=1 rd_en=0 din=9a dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3675000: wr_en=1 rd_en=0 din=9b dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3685000: wr_en=1 rd_en=0 din=9c dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3695000: wr_en=1 rd_en=0 din=9d dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3705000: wr_en=1 rd_en=0 din=9e dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3715000: wr_en=1 rd_en=0 din=9f dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3725000: wr_en=0 rd_en=0 din=a0 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3731000: wr_en=0 rd_en=1 din=a0 dout=92 full=0 empty=0 w_threshold=0 r_threshold=0
+             3755000: wr_en=0 rd_en=1 din=a0 dout=93 full=0 empty=0 w_threshold=0 r_threshold=0
+             3765000: wr_en=0 rd_en=1 din=a0 dout=94 full=0 empty=0 w_threshold=0 r_threshold=0
+             3775000: wr_en=0 rd_en=1 din=a0 dout=95 full=0 empty=0 w_threshold=0 r_threshold=0
+             3795000: wr_en=0 rd_en=1 din=a0 dout=96 full=0 empty=0 w_threshold=0 r_threshold=0
+             3805000: wr_en=0 rd_en=1 din=a0 dout=97 full=0 empty=0 w_threshold=0 r_threshold=0
+             3825000: wr_en=0 rd_en=1 din=a0 dout=98 full=0 empty=0 w_threshold=0 r_threshold=0
+             3835000: wr_en=0 rd_en=1 din=a0 dout=99 full=0 empty=0 w_threshold=0 r_threshold=0
+             3845000: wr_en=0 rd_en=1 din=a0 dout=9a full=0 empty=0 w_threshold=0 r_threshold=0
+             3865000: wr_en=0 rd_en=1 din=a0 dout=9b full=0 empty=0 w_threshold=0 r_threshold=0
+             3875000: wr_en=0 rd_en=1 din=a0 dout=9c full=0 empty=0 w_threshold=0 r_threshold=0
+             3895000: wr_en=0 rd_en=1 din=a0 dout=9d full=0 empty=0 w_threshold=0 r_threshold=0
+             3905000: wr_en=0 rd_en=1 din=a0 dout=9e full=0 empty=0 w_threshold=0 r_threshold=0
+             3915000: wr_en=0 rd_en=1 din=a0 dout=9f full=0 empty=0 w_threshold=0 r_threshold=0
+             3935000: wr_en=0 rd_en=1 din=a0 dout=a0 full=0 empty=0 w_threshold=0 r_threshold=0
+             3941000: wr_en=0 rd_en=0 din=a0 dout=a0 full=0 empty=0 w_threshold=0 r_threshold=0
+             3945000: wr_en=0 rd_en=0 din=a0 dout=7f full=0 empty=0 w_threshold=0 r_threshold=0
+             3965000: wr_en=1 rd_en=0 din=a1 dout=7f full=0 empty=0 w_threshold=0 r_threshold=0
+             3975000: wr_en=1 rd_en=0 din=a2 dout=7f full=0 empty=0 w_threshold=0 r_threshold=0
+             3985000: wr_en=1 rd_en=0 din=a3 dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             3995000: wr_en=1 rd_en=0 din=a4 dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4005000: wr_en=1 rd_en=0 din=a5 dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4015000: wr_en=1 rd_en=0 din=a6 dout=a2 full=0 empty=0 w_threshold=1 r_threshold=0
+             4025000: wr_en=1 rd_en=0 din=a7 dout=a2 full=0 empty=0 w_threshold=1 r_threshold=0
+             4035000: wr_en=1 rd_en=0 din=a8 dout=a2 full=0 empty=0 w_threshold=1 r_threshold=0
+             4045000: wr_en=1 rd_en=0 din=a9 dout=a2 full=0 empty=0 w_threshold=1 r_threshold=0
+             4055000: wr_en=1 rd_en=0 din=aa dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4065000: wr_en=1 rd_en=0 din=ab dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4075000: wr_en=1 rd_en=0 din=ac dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4085000: wr_en=1 rd_en=0 din=ad dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4095000: wr_en=1 rd_en=0 din=ae dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4105000: wr_en=1 rd_en=0 din=af dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4115000: wr_en=0 rd_en=0 din=b0 dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4123000: wr_en=0 rd_en=1 din=b0 dout=a2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4145000: wr_en=0 rd_en=1 din=b0 dout=a3 full=0 empty=0 w_threshold=0 r_threshold=0
+             4155000: wr_en=0 rd_en=1 din=b0 dout=a4 full=0 empty=0 w_threshold=0 r_threshold=0
+             4175000: wr_en=0 rd_en=1 din=b0 dout=a5 full=0 empty=0 w_threshold=0 r_threshold=0
+             4185000: wr_en=0 rd_en=1 din=b0 dout=a6 full=0 empty=0 w_threshold=0 r_threshold=0
+             4193000: wr_en=0 rd_en=1 din=b0 dout=a6 full=0 empty=0 w_threshold=0 r_threshold=1
+             4195000: wr_en=0 rd_en=1 din=b0 dout=a7 full=0 empty=0 w_threshold=0 r_threshold=1
+             4215000: wr_en=0 rd_en=1 din=b0 dout=a8 full=0 empty=0 w_threshold=0 r_threshold=1
+             4225000: wr_en=0 rd_en=1 din=b0 dout=a9 full=0 empty=0 w_threshold=0 r_threshold=1
+             4245000: wr_en=0 rd_en=1 din=b0 dout=aa full=0 empty=0 w_threshold=0 r_threshold=1
+             4249000: wr_en=0 rd_en=1 din=b0 dout=aa full=0 empty=0 w_threshold=0 r_threshold=0
+             4255000: wr_en=0 rd_en=1 din=b0 dout=ab full=0 empty=0 w_threshold=0 r_threshold=0
+             4265000: wr_en=0 rd_en=1 din=b0 dout=ac full=0 empty=0 w_threshold=0 r_threshold=0
+             4285000: wr_en=0 rd_en=1 din=b0 dout=ad full=0 empty=0 w_threshold=0 r_threshold=0
+             4295000: wr_en=0 rd_en=1 din=b0 dout=ae full=0 empty=0 w_threshold=0 r_threshold=0
+             4315000: wr_en=0 rd_en=1 din=b0 dout=af full=0 empty=0 w_threshold=0 r_threshold=0
+             4325000: wr_en=0 rd_en=1 din=b0 dout=b0 full=0 empty=0 w_threshold=0 r_threshold=0
+             4333000: wr_en=0 rd_en=0 din=b0 dout=b0 full=0 empty=0 w_threshold=0 r_threshold=0
+             4335000: wr_en=0 rd_en=0 din=b0 dout=8f full=0 empty=0 w_threshold=0 r_threshold=0
+             4355000: wr_en=1 rd_en=0 din=b1 dout=8f full=0 empty=0 w_threshold=0 r_threshold=0
+             4365000: wr_en=1 rd_en=0 din=b2 dout=8f full=0 empty=0 w_threshold=0 r_threshold=0
+             4375000: wr_en=1 rd_en=0 din=b3 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4385000: wr_en=1 rd_en=0 din=b4 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4395000: wr_en=1 rd_en=0 din=b5 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4405000: wr_en=1 rd_en=0 din=b6 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4415000: wr_en=1 rd_en=0 din=b7 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4425000: wr_en=1 rd_en=0 din=b8 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4435000: wr_en=1 rd_en=0 din=b9 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4445000: wr_en=1 rd_en=0 din=ba dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4455000: wr_en=1 rd_en=0 din=bb dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4465000: wr_en=1 rd_en=0 din=bc dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4475000: wr_en=1 rd_en=0 din=bd dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4485000: wr_en=1 rd_en=0 din=be dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4495000: wr_en=1 rd_en=0 din=bf dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4505000: wr_en=0 rd_en=0 din=c0 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4515000: wr_en=0 rd_en=1 din=c0 dout=b2 full=0 empty=0 w_threshold=0 r_threshold=0
+             4535000: wr_en=0 rd_en=1 din=c0 dout=b3 full=0 empty=0 w_threshold=0 r_threshold=0
+             4545000: wr_en=0 rd_en=1 din=c0 dout=b4 full=0 empty=0 w_threshold=0 r_threshold=0
+             4565000: wr_en=0 rd_en=1 din=c0 dout=b5 full=0 empty=0 w_threshold=0 r_threshold=0
+             4575000: wr_en=0 rd_en=1 din=c0 dout=b6 full=0 empty=0 w_threshold=0 r_threshold=0
+             4595000: wr_en=0 rd_en=1 din=c0 dout=b7 full=0 empty=0 w_threshold=0 r_threshold=0
+             4605000: wr_en=0 rd_en=1 din=c0 dout=b8 full=0 empty=0 w_threshold=0 r_threshold=0
+             4615000: wr_en=0 rd_en=1 din=c0 dout=b9 full=0 empty=0 w_threshold=0 r_threshold=0
+             4635000: wr_en=0 rd_en=1 din=c0 dout=ba full=0 empty=0 w_threshold=0 r_threshold=0
+             4645000: wr_en=0 rd_en=1 din=c0 dout=bb full=0 empty=0 w_threshold=0 r_threshold=0
+             4665000: wr_en=0 rd_en=1 din=c0 dout=bc full=0 empty=0 w_threshold=0 r_threshold=0
+             4675000: wr_en=0 rd_en=1 din=c0 dout=bd full=0 empty=0 w_threshold=0 r_threshold=0
+             4685000: wr_en=0 rd_en=1 din=c0 dout=be full=0 empty=0 w_threshold=0 r_threshold=0
+             4705000: wr_en=0 rd_en=1 din=c0 dout=bf full=0 empty=0 w_threshold=0 r_threshold=0
+             4715000: wr_en=0 rd_en=1 din=c0 dout=c0 full=0 empty=0 w_threshold=0 r_threshold=0
+             4725000: wr_en=0 rd_en=0 din=c0 dout=c0 full=0 empty=0 w_threshold=0 r_threshold=0
+             4735000: wr_en=0 rd_en=0 din=c0 dout=9f full=0 empty=0 w_threshold=0 r_threshold=0
+$finish called at time : 4845 ns : File "C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.srcs/sim_1/imports/TESTBENCH/tb_async_gray_code_fifo_test2.v" Line 118
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse C:/C12_256_GRAY_FIFO/TESTBENCH/tb_gray_counter.v
+update_compile_order -fileset sim_1
+set_property top tb_gray_counter [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_gray_counter' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_gray_counter_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/C12_256_GRAY_FIFO/TESTBENCH/tb_gray_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_gray_counter
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+Vivado Simulator 2017.4
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: C:/Vivado/2017.4/bin/unwrapped/win64.o/xelab.exe -wto 5766413a4beb4eb3b9de9c7515db2072 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_gray_counter_behav xil_defaultlib.tb_gray_counter xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.gray_counter
+Compiling module xil_defaultlib.tb_gray_counter
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_gray_counter_behav
+
+****** Webtalk v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_gray_counter_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Fri Jan  2 14:51:07 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/C12_256_GRAY_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_gray_counter_behav -key {Behavioral:sim_1:Functional:tb_gray_counter} -tclbatch {tb_gray_counter.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2017.4
+Time resolution is 1 ps
+source tb_gray_counter.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_gray_counter_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 839.227 ; gain = 0.000
+restart
+INFO: [Simtcl 6-17] Simulation restarted
+run all
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+export_ip_user_files -of_objects  [get_files C:/C12_256_GRAY_FIFO/TESTBENCH/tb_gray_counter.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/C12_256_GRAY_FIFO/TESTBENCH/tb_gray_counter.v
+update_compile_order -fileset sim_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Jan  2 14:52:49 2026...

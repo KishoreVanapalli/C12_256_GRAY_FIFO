@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sun Feb  2 01:21:12 2025
+# Process ID: 10872
+# Current directory: W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.runs/synth_1
+# Command line: vivado.exe -log async_gray_code_fifo.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source async_gray_code_fifo.tcl
+# Log file: W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.runs/synth_1/async_gray_code_fifo.vds
+# Journal file: W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/SYNTH/ASYNC_GRAY_CODE_FIFO.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source async_gray_code_fifo.tcl -notrace

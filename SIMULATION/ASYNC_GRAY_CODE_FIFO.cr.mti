@@ -1,0 +1,57 @@
+W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_dual_port_ram.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_dual_port_ram.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module tb_dual_port_ram
+
+Top level modules:
+	tb_dual_port_ram
+
+} {} {}} W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module tb_async_gray_code_fifo
+
+Top level modules:
+	tb_async_gray_code_fifo
+
+} {} {}} W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_gray_counter.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_gray_counter.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module tb_gray_counter
+
+Top level modules:
+	tb_gray_counter
+
+} {} {}} W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/sync.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/sync.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module sync
+
+Top level modules:
+	sync
+
+} {} {}} W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/dual_port_ram.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/dual_port_ram.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module dual_port_ram
+
+Top level modules:
+	dual_port_ram
+
+} {} {}} W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/async_gray_code_fifo.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/async_gray_code_fifo.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module async_gray_code_fifo
+
+Top level modules:
+	async_gray_code_fifo
+
+} {} {}} W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo_test2.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/TESTBENCH/tb_async_gray_code_fifo_test2.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module tb_async_gray_code_fifo_test2
+
+Top level modules:
+	tb_async_gray_code_fifo_test2
+
+} {} {}} W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/gray_counter.v {1 {vlog -work work -novopt W:/Srinivas_sir_2024_2025/PEC_2024_2025/PROJECTS_CODES/B1_ASYNC_FIFO/RTL/gray_counter.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module gray_counter
+
+Top level modules:
+	gray_counter
+
+} {} {}}

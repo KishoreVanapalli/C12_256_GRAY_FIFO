@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchTime="1738439468">
+  <File Type="PA-TCL" Name="async_gray_code_fifo.tcl"/>
+  <File Type="REPORTS-TCL" Name="async_gray_code_fifo_reports.tcl"/>
+  <File Type="RDS-RDS" Name="async_gray_code_fifo.vds"/>
+  <File Type="RDS-UTIL" Name="async_gray_code_fifo_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="async_gray_code_fifo_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="async_gray_code_fifo.dcp"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/RTL/dual_port_ram.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../RTL/dual_port_ram.v"/>
+        <Attr Name="ImportTime" Val="1738345347"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/RTL/gray_counter.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../RTL/gray_counter.v"/>
+        <Attr Name="ImportTime" Val="1738419643"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/RTL/sync.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../RTL/sync.v"/>
+        <Attr Name="ImportTime" Val="1738345728"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/RTL/async_gray_code_fifo.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../RTL/async_gray_code_fifo.v"/>
+        <Attr Name="ImportTime" Val="1738392155"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="async_gray_code_fifo"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/async_gray_fifo.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/new/async_gray_fifo.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2017"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

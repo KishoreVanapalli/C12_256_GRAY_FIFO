@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ASYNC_GRAY_CODE_FIFO.srcs/sources_1/imports/RTL/gray_counter.v" \
+"../../../../../TESTBENCH/tb_gray_counter.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
